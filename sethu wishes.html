@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Suji Maa 💜</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;font-family:Poppins,sans-serif;color:#fff}
+body{background:linear-gradient(135deg,#2b1055,#7a4fd1,#c9a7f5,#f5b8dd);background-size:300% 300%;animation:bg 14s ease infinite}
+@keyframes bg{50%{background-position:100% 100%}}
+.script{font-family:'Great Vibes',cursive;font-weight:400;text-shadow:0 0 18px #e0b3ff}
+h1.script{font-size:clamp(2.6rem,9vw,5rem);line-height:1.1}
+h2.script{font-size:clamp(2rem,6.5vw,3.4rem);line-height:1.2;margin-bottom:14px}
+p{line-height:1.7}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.fl{position:absolute;bottom:-40px;animation:up linear forwards;opacity:.85}
+.fl.dn{top:-40px;bottom:auto;animation-name:dn}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+@keyframes dn{to{transform:translateY(115vh) rotate(200deg)}}
+.s{position:absolute;inset:0;padding:64px 16px 84px;display:flex;overflow-y:auto;text-align:center;opacity:0;visibility:hidden;transform:scale(.93);filter:blur(8px);transition:opacity .8s,transform .8s,filter .8s,visibility .8s;z-index:2}
+.s.on{opacity:1;visibility:visible;transform:none;filter:none}
+.w{margin:auto;width:100%;max-width:760px}
+.card{background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid rgba(230,200,255,.65);border-radius:24px;padding:20px;box-shadow:0 0 30px rgba(190,140,255,.5)}
+.btn{font:600 1rem Poppins,sans-serif;color:#fff;background:linear-gradient(45deg,#9b5de5,#f15bb5);border:0;border-radius:40px;padding:12px 26px;cursor:pointer;box-shadow:0 0 18px #c77dff;transition:.3s;margin:6px}
+.btn:hover:not(:disabled){transform:scale(1.07);box-shadow:0 0 32px #ff9de2}
+.btn:disabled{opacity:.6;cursor:default}
+.rv{opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}
+.rv.in{opacity:1;transform:none}
+#top{position:fixed;top:12px;left:14px;right:14px;display:flex;align-items:center;gap:10px;z-index:10}
+#pn{font-weight:600;min-width:34px}
+#bt{flex:1;height:6px;background:#ffffff40;border-radius:6px;overflow:hidden}
+#bar{height:100%;width:17%;background:linear-gradient(90deg,#c77dff,#ff9de2);transition:width .6s}
+#mu{background:#ffffff30;border:1px solid #ffffff80;color:#fff;width:38px;height:38px;border-radius:50%;font-size:1.1rem;cursor:pointer}
+#nav{position:fixed;bottom:16px;left:14px;right:14px;display:flex;justify-content:space-between;z-index:10}
+.cake{width:min(260px,70vw);filter:drop-shadow(0 0 22px #ffd6f0)}
+.flame{fill:#ffcf4d;transform-box:fill-box;transform-origin:50% 100%;animation:fk .3s infinite alternate}
+.flame:nth-child(2){animation-delay:.1s}.flame:nth-child(3){animation-delay:.2s}
+@keyframes fk{to{transform:scale(.8,1.18) rotate(6deg)}}
+.opening .cake{animation:pop .9s}
+@keyframes pop{50%{transform:scale(1.3) rotate(6deg)}}
+.big{font-size:clamp(4rem,20vw,8rem);animation:gl 2.5s ease-in-out infinite alternate}
+@keyframes gl{from{text-shadow:0 0 12px #c77dff}to{text-shadow:0 0 38px #fff,0 0 60px #d9b3ff}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0;text-align:left}
+.grid .card{padding:14px;font-size:.92rem}
+#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:.8rem;max-width:280px;margin:12px auto}
+#cal span,#cal b{padding:5px 0;border-radius:50%}
+.d12{background:#f15bb5;box-shadow:0 0 16px #ff9de2;animation:pu 1.5s infinite}
+@keyframes pu{50%{transform:scale(1.2)}}
+.ta{font-family:'Noto Sans Tamil',sans-serif;font-size:clamp(1.1rem,4.2vw,1.5rem);line-height:2}
+.st{margin-bottom:18px}
+.hl{color:#ffd1f0;text-shadow:0 0 10px #ff7ac8,0 0 20px #ff7ac8}
+.eyes{width:210px;filter:drop-shadow(0 0 10px #e0b3ff);margin-bottom:8px}
+.main-q{font-size:clamp(1rem,3.4vw,1.2rem);margin-bottom:14px}
+.q{margin:8px auto;max-width:520px;padding:10px 16px;background:#ffffff1f;border-radius:16px}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;margin:8px 0}
+.tab{font:600 .85rem Poppins,sans-serif;color:#fff;background:#ffffff25;border:1px solid #ffffff70;border-radius:30px;padding:8px 14px;margin:4px;cursor:pointer}
+.tab.a{background:linear-gradient(45deg,#9b5de5,#f15bb5)}
+.g[hidden]{display:none}
+.m{margin:10px 0;min-height:3.2em}
+.bx{font-size:3.6rem;background:none;border:0;cursor:pointer;margin:6px;transition:.3s}
+.bx:hover{transform:scale(1.2) rotate(-6deg)}
+.op{display:block;margin:8px auto;width:min(340px,100%)}
+#ar{position:relative;height:300px;overflow:hidden;border-radius:18px;background:#ffffff15;margin:10px 0;touch-action:manipulation}
+.ht{position:absolute;bottom:-40px;font-size:34px;cursor:pointer;user-select:none;animation:rs linear forwards}
+@keyframes rs{to{transform:translateY(-340px)}}
+.wish{font-size:1.15rem;min-height:4em;animation:gl 1.6s infinite alternate}
+.gift{position:relative;width:90px;height:84px;margin:26px auto 10px;cursor:pointer}
+.gift .b{position:absolute;bottom:0;width:90px;height:56px;background:#e0559f;border-radius:6px}
+.gift .b:after{content:"";position:absolute;left:40px;width:10px;height:100%;background:#fff9}
+.gift .l{position:absolute;top:0;left:-5px;width:100px;height:28px;background:#f48fd0;border-radius:6px;transition:.6s;transform-origin:left}
+.gift.open .l{transform:translate(-16px,-42px) rotate(-38deg)}
+.bs{position:fixed;z-index:50;pointer-events:none;animation:bs 1.2s ease-out forwards}
+@keyframes bs{to{transform:translate(var(--x),var(--y)) scale(.4);opacity:0}}
+#ld{position:fixed;inset:0;z-index:99;background:#2b1055;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .8s}
+#ld span{font-size:4rem;animation:pu 1s infinite}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+</style></head><body>
+<div id="ld"><span>💜</span><p class="script" style="font-size:1.8rem">Preparing your surprise…</p></div>
+<div id="fx"></div>
+<div id="top"><b id="pn">1/6</b><div id="bt"><div id="bar"></div></div><button id="mu" title="Music on/off">🔇</button></div>
+
+<section class="s on" id="s1"><div class="w">
+<h1 class="script">Happiest Birthday<br>Suji Maa 🎀</h1>
+<div class="cakeslot" style="margin:14px 0"></div>
+<button class="btn" id="open">Open Your Surprise 💌</button></div></section>
+
+<section class="s"><div class="w">
+<h2 class="script rv">Born on 12 • 12 ✨</h2>
+<p class="rv">Some dates are special, but December 12 became even more special because someone like you was born on this day.</p>
+<div class="big script rv">12:12</div>
+<div class="grid rv">
+<div class="card"><b>12 ✨</b><br>Represents completeness, harmony, and a beautiful cycle of life in popular numerological symbolism.</div>
+<div class="card"><b>12/12 🌙</b><br>Often associated with balance, new beginnings, personal growth, and positive energy in popular spiritual interpretations.</div>
+<div class="card"><b>December 12 🎂</b><br>A special day to celebrate a wonderful person entering this world.</div>
+<div class="card"><b>Two 12s 💜</b><br>A beautiful visual reminder of a date that deserves to be remembered twice.</div></div>
+<div class="card rv"><b>❄ December 🌸</b><div id="cal"></div></div>
+<p class="rv" style="margin-top:16px">Maybe 12/12 is just another date for the world, but for me, it's the birthday of someone truly special. 💜</p>
+</div></section>
+
+<section class="s"><div class="w">
+<h2 class="script rv">Some Feelings Are Better Expressed Through Poetry... 💜</h2>
+<div class="card ta">
+<p class="st rv">எதையுமே<br>எதிர்பார்க்காத போது<br>கிடைத்த <span class="hl">அன்பு</span><br>எதிர் பார்க்கும் போது<br>தூரமானதேனோ,</p>
+<p class="st rv">கலங்கித்தான்<br>போகின்றது<br>கண்களும்<br><span class="hl">உன்னை</span><br>காணமலிருந்து<br>காணும்போது</p>
+<p class="st rv">மறக்க முடியாத<br>பிம்பம் <span class="hl">நீ</span><br>தவிர்க்க முடியாத<br>நினைவும் <span class="hl">நீ</span></p></div>
+<p class="ta rv" style="margin-top:14px">சில உணர்வுகளுக்கு வார்த்தைகள் போதாது... 💜</p>
+</div></section>
+
+<section class="s"><div class="w">
+<h2 class="script rv">The Magic Behind Your Eyes &amp; Smile 💜</h2>
+<svg class="eyes rv" viewBox="0 0 200 100"><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M15 40q25-32 50 0q-25 24-50 0z"/><path d="M135 40q25-32 50 0q-25 24-50 0z"/><path d="M62 80q38 22 76 0"/></g><g fill="#d9a8ff"><circle cx="40" cy="38" r="10"/><circle cx="160" cy="38" r="10"/></g><g fill="#fff"><circle cx="36" cy="33" r="3"/><circle cx="156" cy="33" r="3"/></g></svg>
+<div class="card rv"><p class="main-q">"Your eyes hold a thousand untold stories, and your smile has a magic that can turn even my ordinary days into beautiful memories. I don't know how you do it, but one little glance and one sweet smile from you are enough to make my heart skip a beat. 💜"</p></div>
+<p class="q rv">"Your eyes are my favourite place to get lost in. 👀"</p>
+<p class="q rv">"Your smile is my favourite notification. 🎀"</p>
+<p class="q rv">"One glance from you, a thousand feelings in me. 💜"</p>
+<p class="q rv">"You may not notice it, but your smile makes everything brighter. ✨"</p>
+</div></section>
+
+<section class="s"><div class="w">
+<h2 class="script">A Little Fun for the Birthday Girl! 🎀</h2>
+<div class="tabs"><button class="tab a" data-g="g1">Guess the Heart 💜</button><button class="tab" data-g="g2">Know Me? 🥰</button><button class="tab" data-g="g3">Catch Hearts 💗</button><button class="tab" data-g="g4">Make a Wish ✨</button></div>
+<div class="card">
+<div class="g" id="g1"><p>Only one box hides a heart. Pick one!</p><div><button class="bx"></button><button class="bx"></button><button class="bx"></button></div><p class="m" id="g1m"></p><button class="btn" id="g1r">Play again</button></div>
+<div class="g" id="g2" hidden></div>
+<div class="g" id="g3" hidden><p>Tap the hearts! 💗 Score: <b id="sc">0</b> · Time: <b id="tm">30</b>s</p><div id="ar"></div><p class="m" id="g3m"></p><button class="btn" id="g3s">Start Game</button></div>
+<div class="g" id="g4" hidden><p class="wish" id="wt">Make a wish and tap the button ✨</p><button class="btn" id="g4b">Make a Birthday Wish ✨</button></div>
+</div></div></section>
+
+<section class="s"><div class="w">
+<h2 class="script rv">A Few Words Just for You, Suji Maa 💜</h2>
+<div class="card" style="font-size:clamp(.98rem,3.4vw,1.12rem)">
+<p class="rv">Once you entered my life unexpectedly, you slowly turned into one of my favourite persons.</p><br>
+<p class="rv">Whatever it is, I have limitless memories and unforgettable moments with you.</p><br>
+<p class="rv">Whatever you do and wherever life takes you, you will always be a special one to me, crusheyy. 💜</p><br>
+<p class="rv">I hope this beautiful bond will continue forever, and I wish we keep creating more memories together.</p><br>
+<p class="rv">I genuinely hope this birthday surprise becomes an unforgettable birthday wish for you, crusheyy.</p><br>
+<p class="rv">You deserve all the happiness, love, smiles, and beautiful moments in this world.</p><br>
+<p class="rv"><b>Once again, Happiest Birthday, Suji Maa! 🎂🎀💜</b></p><br>
+<p class="rv script" style="font-size:1.8rem">With lots of love and care... 💌</p></div>
+<div class="gift" id="gift" title="Open me!"><div class="l"></div><div class="b"></div></div>
+<p style="font-size:.85rem">Tap the gift 🎁</p>
+<div class="cakeslot" style="margin-top:10px"></div>
+<h2 class="script" style="margin-top:10px">You Are Special, Always! 💜🎀</h2>
+<button class="btn" id="rs">Restart the Surprise ↺</button>
+</div></section>
+
+<div id="nav"><button class="btn" id="bk">← Back</button><button class="btn" id="nx">Next 💜</button></div>
+
+<template id="ck"><svg class="cake" viewBox="0 0 200 190"><ellipse cx="100" cy="176" rx="92" ry="10" fill="#ffffff55"/><rect x="25" y="110" width="150" height="62" rx="14" fill="#f48fd0"/><rect x="45" y="68" width="110" height="46" rx="12" fill="#c9a0ff"/><path d="M25 124q12 14 25 0t25 0 25 0 25 0 25 0 25 0v-8H25z" fill="#fff"/><path d="M45 82q9 11 18 0t18 0 18 0 18 0 19 0v-6H45z" fill="#fff"/><g fill="#ffd6f0"><rect x="70" y="42" width="8" height="28" rx="3"/><rect x="96" y="42" width="8" height="28" rx="3"/><rect x="122" y="42" width="8" height="28" rx="3"/></g><g><ellipse class="flame" cx="74" cy="32" rx="5" ry="10"/><ellipse class="flame" cx="100" cy="32" rx="5" ry="10"/><ellipse class="flame" cx="126" cy="32" rx="5" ry="10"/></g></svg></template>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S=$$('.s');let cur=0,T=[];
+
+/* ---------- Navigation ---------- */
+function go(n){
+  if(n<0||n>5)return;cur=n;T.forEach(clearTimeout);T=[];stopG();
+  S.forEach((s,i)=>{s.classList.toggle('on',i==n);s.querySelectorAll('.rv').forEach(e=>e.classList.remove('in'))});
+  S[n].querySelectorAll('.rv').forEach((e,i)=>T.push(setTimeout(()=>e.classList.add('in'),600+i*(n==2?1300:380))));
+  $('#pn').textContent=(n+1)+'/6';$('#bar').style.width=(n+1)/6*100+'%';
+  $('#bk').style.visibility=n?'visible':'hidden';
+  $('#nx').style.visibility=(n&&n<5)?'visible':'hidden';
+  S[n].scrollTop=0;
+}
+$('#bk').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);
+$('#rs').onclick=()=>{S[0].classList.remove('opening');go(0)};
+addEventListener('keydown',e=>{if(e.key=='ArrowRight'&&cur>0)go(cur+1);if(e.key=='ArrowLeft')go(cur-1)});
+
+/* ---------- Floating particles ---------- */
+const TH=[['💜','🎀','✨'],['❄','✨','💜'],['🌸','💜','✨'],['🦋','✨','💜'],['💗','💜','🎀'],['✨','💜','🎀']];
+setInterval(()=>{
+  if(document.hidden)return;
+  const e=document.createElement('span'),t=TH[cur],dn=cur==1||cur==2;
+  e.className='fl'+(dn?' dn':'');e.textContent=t[Math.random()*t.length|0];
+  e.style.cssText=`left:${Math.random()*100}%;font-size:${14+Math.random()*20}px;animation-duration:${6+Math.random()*6}s;color:#e3c4ff`;
+  $('#fx').append(e);setTimeout(()=>e.remove(),12500);
+},450);
+function burst(x,y,n=16){
+  const a=['💜','✨','💗','🎀'];
+  for(let i=0;i<n;i++){
+    const e=document.createElement('span'),g=Math.random()*6.28,d=60+Math.random()*120;
+    e.className='bs';e.textContent=a[i%4];e.style.left=x+'px';e.style.top=y+'px';
+    e.style.setProperty('--x',Math.cos(g)*d+'px');e.style.setProperty('--y',Math.sin(g)*d+'px');
+    document.body.append(e);setTimeout(()=>e.remove(),1300);
+  }
+}
+
+/* ---------- Music (soft synthesized lullaby, no files needed) ---------- */
+let ac,mg,muted=false,step=0;
+function startMusic(){
+  if(ac)return;
+  ac=new(window.AudioContext||window.webkitAudioContext)();mg=ac.createGain();mg.gain.value=.5;mg.connect(ac.destination);
+  const ch=[[261.63,329.63,392],[220,261.63,329.63],[174.61,220,261.63],[196,246.94,293.66]],pat=[0,1,2,1,2,1,2,1];
+  const note=(f,d,v)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;
+    o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.03);
+    g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(mg);o.start(t);o.stop(t+d)};
+  setInterval(()=>{
+    if(ac.state=='suspended')ac.resume();
+    const c=ch[(step>>3)%4],i=step%8;
+    note(c[pat[i]]*(i>5?2:1),1.6,.14);
+    if(i==0){note(c[0]/2,3,.12);note(c[1],3,.05)}
+    step++;
+  },480);
+}
+$('#mu').onclick=()=>{
+  if(!ac){startMusic();$('#mu').textContent='🔊';return}
+  muted=!muted;mg.gain.value=muted?0:.5;$('#mu').textContent=muted?'🔇':'🔊';
+};
+addEventListener('pointerdown',()=>startMusic(),{once:true});
+$('#mu').addEventListener('pointerdown',e=>e.stopPropagation());
+addEventListener('pointerdown',()=>{if(ac)$('#mu').textContent=muted?'🔇':'🔊'});
+
+/* ---------- Slide 1 ---------- */
+$$('.cakeslot').forEach(e=>e.innerHTML=$('#ck').innerHTML);
+$('#open').onclick=e=>{S[0].classList.add('opening');burst(e.clientX,e.clientY,28);setTimeout(()=>burst(innerWidth/2,innerHeight/2,30),400);setTimeout(()=>go(1),1000)};
+
+/* ---------- Slide 2 calendar ---------- */
+$('#cal').innerHTML=['S','M','T','W','T','F','S'].map(d=>`<b>${d}</b>`).join('')+'<i></i><i></i>'+
+  Array.from({length:31},(_,i)=>`<span class="${i==11?'d12':''}">${i+1}</span>`).join('');
+
+/* ---------- Slide 5 games ---------- */
+$$('.tab').forEach(t=>t.onclick=()=>{
+  stopG();$$('.tab').forEach(x=>x.classList.toggle('a',x==t));$$('.g').forEach(g=>g.hidden=g.id!=t.dataset.g);
+});
+// Game 1
+let hb;
+function g1(){hb=Math.random()*3|0;$('#g1m').textContent='Pick a gift box 🎁';$$('#g1 .bx').forEach(b=>{b.textContent='🎁';b.classList.remove('x')})}
+$$('#g1 .bx').forEach((b,i)=>b.onclick=e=>{
+  if(b.classList.contains('x'))return;b.classList.add('x');
+  if(i==hb){b.textContent='💜';$$('#g1 .bx').forEach(x=>x.classList.add('x'));
+    $('#g1m').textContent='You found the heart! Happy Birthday, Suji Maa — you are the heart of every happy moment 🎀';burst(e.clientX,e.clientY,26)}
+  else{b.textContent='✨';$('#g1m').textContent='Just sparkles this time… try another box! 🥺'}
+});
+$('#g1r').onclick=g1;
+// Game 2
+const Q=[
+["What is my favourite thing about you?",[["Your smile 😊","Smile is on the list… but it's not the whole answer 😉"],["Your kindness 🌸","Kind and cute? That's unfair 🥺"],["Your eyes 👀","Careful, I might get lost in them again 💜"]]],
+["What makes your smile so special?",[["It lights up the room ✨","Brighter than all the stars on this page 🌟"],["It's contagious 😄","Guilty! I can't stop smiling either 🥰"],["It makes my day 💜","Every. Single. Time. 🎀"]]],
+["Which word describes you best?",[["Precious 💎","Rare and priceless, absolutely 💜"],["Magical ✨","Sprinkling sparkles everywhere you go 🪄"],["Adorable 🎀","Okay, that one was too easy 😌"]]],
+["What is one memory I would never forget?",[["Our first chat 💬","Where it all began 🥹"],["Every laugh we shared 😂","Those are the best ones 💗"],["All of them! 🥰","Correct. Every moment counts 💜"]]],
+["What would I wish for you today?",[["Endless happiness 🌈","Wished it with all my heart 💜"],["All your dreams 🌟","Go get every one of them 🎀"],["Lots and lots of cake 🎂","Also true. Save me a slice 😋"]]]
+];
+let qi=0;
+function g2(){
+  if(qi>=5){$('#g2').innerHTML='<p class="m">All five done! You know me so well 🥰💜<br>Happy Birthday, Suji Maa!</p><button class="btn" id="g2r">Play again</button>';burst(innerWidth/2,innerHeight/2,24);$('#g2r').onclick=()=>{qi=0;g2()};return}
+  const [q,o]=Q[qi];
+  $('#g2').innerHTML=`<p class="q">${qi+1}/5 · ${q}</p>`+o.map((x,i)=>`<button class="btn op" data-i="${i}">${x[0]}</button>`).join('')+'<p class="m" id="g2m"></p>';
+  $$('#g2 .op').forEach(b=>b.onclick=()=>{
+    $$('#g2 .op').forEach(x=>x.disabled=true);$('#g2m').textContent=o[b.dataset.i][1];
+    setTimeout(()=>{qi++;g2()},1800);
+  });
+}
+// Game 3
+let sc=0,tl=30,iv,sp;
+function stopG(){clearInterval(iv);clearInterval(sp)}
+$('#g3s').onclick=()=>{
+  stopG();sc=0;tl=30;$('#sc').textContent=0;$('#tm').textContent=30;$('#ar').innerHTML='';$('#g3m').textContent='';$('#g3s').textContent='Restart';
+  iv=setInterval(()=>{
+    $('#tm').textContent=--tl;
+    if(tl<=0){stopG();$('#ar').innerHTML='';
+      const m=sc>=25?'Superstar! 🌟':sc>=12?'Lovely catch! 💜':'Cute try! 🎀';
+      $('#g3m').textContent=`Final score: ${sc} — ${m} Happy Birthday, Suji Maa! 🎂`;burst(innerWidth/2,innerHeight/2,24)}
+  },1000);
+  sp=setInterval(()=>{
+    const h=document.createElement('span');h.className='ht';h.textContent=['💜','💗','💖'][Math.random()*3|0];
+    h.style.left=Math.random()*85+'%';h.style.animationDuration=2.5+Math.random()*2+'s';
+    h.onpointerdown=e=>{$('#sc').textContent=++sc;h.remove();burst(e.clientX,e.clientY,4)};
+    $('#ar').append(h);setTimeout(()=>h.remove(),5000);
+  },550);
+};
+// Game 4
+const W=["May your day be as sweet as the smile you give everyone 💜","Wishing you a year full of love, laughter and cake 🎂","May every little dream of yours come true ✨","You deserve all the happiness in the world, Suji Maa 🎀","May this year bring you endless beautiful memories 🌸","Stay as magical as you are, always 💫","Wishing you peace, joy and the biggest smiles 🥰","May life treat you as gently as you treat everyone else 💗"];
+$('#g4b').onclick=e=>{
+  const t=$('#wt');t.style.animation='none';void t.offsetWidth;t.style.animation='';
+  t.textContent=W[Math.random()*W.length|0];burst(e.clientX,e.clientY,20);
+};
+
+/* ---------- Slide 6 gift ---------- */
+$('#gift').onclick=e=>{$('#gift').classList.add('open');const r=e.currentTarget.getBoundingClientRect();
+  burst(r.left+45,r.top+10,30);setTimeout(()=>burst(r.left+45,r.top,20),400)};
+
+g1();g2();go(0);
+addEventListener('load',()=>setTimeout(()=>{$('#ld').style.opacity=0;setTimeout(()=>$('#ld').remove(),800)},1800));
+</script></body></html>
